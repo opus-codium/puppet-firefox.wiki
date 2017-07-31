@@ -1,0 +1,28 @@
+# Security
+
+```puppet
+firefox::pref { 'pdfjs.disabled':            value => true }
+firefox::pref { 'network.IDN_show_punycode': value => true }
+```
+
+# Confidentiality
+
+https://wiki.mozilla.org/Security/Referrer
+
+```puppet
+firefox::pref { 'network.http.sendRefererHeader':              value => 0 }
+firefox::pref { 'network.http.referer.trimmingPolicy':         value => 2 }
+firefox::pref { 'network.http.referer.XOriginTrimmingPolicy':  value => 2 }
+firefox::pref { 'network.http.referer.XOriginPolicy':          value => 2 }
+firefox::pref { 'network.http.referer.spoofSource':            value => true }
+firefox::pref { 'network.http.sendSecureXSiteReferrer':        value => false }
+```
+
+# Usability
+
+```puppet
+firefox::pref { 'browser.newtabpage.enabled':        value => false }
+firefox::pref { 'browser.startup.homepage':          value => 'about:blank' }
+firefox::pref { 'browser.urlbar.trimURLs':           value => false }
+firefox::pref { 'browser.urlbar.formatting.enabled': value => false }
+```
