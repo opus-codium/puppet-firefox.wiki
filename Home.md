@@ -1,8 +1,9 @@
 # Security
 
 ```puppet
-firefox::pref { 'pdfjs.disabled':            value => true }
-firefox::pref { 'network.IDN_show_punycode': value => true }
+firefox::pref { 'pdfjs.disabled':                               value => true }
+firefox::pref { 'network.IDN_show_punycode':                    value => true }
+firefox::pref { 'security.mixed_content.block_display_content': value => true }
 ```
 
 # Confidentiality
