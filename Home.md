@@ -22,8 +22,11 @@ firefox::pref { 'network.http.sendSecureXSiteReferrer':        value => false }
 # Usability
 
 ```puppet
-firefox::pref { 'browser.newtabpage.enabled':        value => false }
-firefox::pref { 'browser.startup.homepage':          value => 'about:blank' }
-firefox::pref { 'browser.urlbar.trimURLs':           value => false }
-firefox::pref { 'browser.urlbar.formatting.enabled': value => false }
+firefox::pref { 'browser.newtabpage.enabled':               value => false }
+firefox::pref { 'browser.startup.homepage':                 value => 'about:blank' }
+firefox::pref { 'browser.urlbar.trimURLs':                  value => false }
+firefox::pref { 'browser.urlbar.formatting.enabled':        value => false }
+firefox::pref { 'dom.event.clipboardevents.enabled':        value => false }
+firefox::pref { 'browser.fixup.alternate.enabled':          value => false }
+firefox::pref { 'browser.fixup.dns_first_for_single_words': value => true }
 ```
