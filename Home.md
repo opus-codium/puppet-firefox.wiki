@@ -1,3 +1,5 @@
+http://kb.mozillazine.org/About:config_entries
+
 # Security
 
 ```puppet
@@ -5,6 +7,7 @@ firefox::pref { 'pdfjs.disabled':                               value => true }
 firefox::pref { 'network.IDN_show_punycode':                    value => true }
 firefox::pref { 'security.mixed_content.block_display_content': value => true }
 ```
+http://kb.mozillazine.org/Network.IDN_show_punycode
 
 # Confidentiality
 
