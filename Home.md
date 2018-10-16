@@ -14,13 +14,15 @@ http://kb.mozillazine.org/Network.IDN_show_punycode
 https://wiki.mozilla.org/Security/Referrer
 
 ```puppet
-firefox::pref { 'network.http.sendRefererHeader':              value => 0 }
+firefox::pref { 'network.http.sendRefererHeader':              value => 0 } # [1]
 firefox::pref { 'network.http.referer.trimmingPolicy':         value => 2 }
 firefox::pref { 'network.http.referer.XOriginTrimmingPolicy':  value => 2 }
 firefox::pref { 'network.http.referer.XOriginPolicy':          value => 2 }
 firefox::pref { 'network.http.referer.spoofSource':            value => true }
 firefox::pref { 'network.http.sendSecureXSiteReferrer':        value => false }
 ```
+
+[1] Breaks login on ovh.com
 
 # Usability
 
