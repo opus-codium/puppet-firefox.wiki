@@ -6,6 +6,12 @@ http://kb.mozillazine.org/About:config_entries
 firefox::pref { 'pdfjs.disabled':                               value => true }
 firefox::pref { 'network.IDN_show_punycode':                    value => true }
 firefox::pref { 'security.mixed_content.block_display_content': value => true }
+
+# 1 - TLS 1.0 (default)
+# 2 - TLS 1.1
+# 3 - TLS 1.2
+# 4 - TLS 1.4
+firefox::pref { 'security.tls.version.min': value => 3 }
 ```
 http://kb.mozillazine.org/Network.IDN_show_punycode
 
