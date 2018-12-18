@@ -10,7 +10,7 @@ firefox::pref { 'security.mixed_content.block_display_content': value => true }
 # 1 - TLS 1.0 (default)
 # 2 - TLS 1.1
 # 3 - TLS 1.2
-# 4 - TLS 1.4
+# 4 - TLS 1.3
 firefox::pref { 'security.tls.version.min': value => 3 }
 ```
 http://kb.mozillazine.org/Network.IDN_show_punycode
