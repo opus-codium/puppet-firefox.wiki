@@ -30,6 +30,7 @@ firefox::pref { 'network.http.referer.XOriginTrimmingPolicy':  value => 2 }
 firefox::pref { 'network.http.referer.XOriginPolicy':          value => 2 }
 firefox::pref { 'network.http.referer.spoofSource':            value => true }
 firefox::pref { 'network.http.sendSecureXSiteReferrer':        value => false }
+firefox::pref { 'privacy.donottrackheader.enabled':            value => true }
 ```
 
 [1] Breaks login on ovh.com
