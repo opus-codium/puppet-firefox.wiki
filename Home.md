@@ -19,7 +19,7 @@ firefox::pref { 'security.tls.enable_0rtt_data': value => false }
 ```
 http://kb.mozillazine.org/Network.IDN_show_punycode
 
-# Confidentiality
+# Privacy
 
 https://wiki.mozilla.org/Security/Referrer
 
@@ -32,6 +32,8 @@ firefox::pref { 'network.http.referer.spoofSource':            value => true }
 firefox::pref { 'network.http.sendSecureXSiteReferrer':        value => false }
 firefox::pref { 'privacy.donottrackheader.enabled':            value => true }
 firefox::pref { 'privacy.trackingprotection.enabled':          value => true }
+firefox::pref { 'signon.rememberSignons':                      value => false }
+firefox::pref { 'app.shield.optoutstudies.enabled':            value => true }
 
 # 0 = accept all cookies by default (default)
 # 1 = only accept from the originating site (block third party cookies)
