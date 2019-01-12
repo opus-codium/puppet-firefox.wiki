@@ -43,6 +43,7 @@ firefox::pref { 'browser.urlbar.suggest.searches':             value => false }
 # 4 ~= block third party trackers (undocumented)
 firefox::pref { 'network.cookie.cookieBehavior':               value => 1 }
 firefox::pref { 'privacy.firstparty.isolate':                  value => true }
+firefox::pref { 'security.ssl.disable_session_identifiers':    value => true }
 ```
 
 [1] Breaks login on ovh.com
