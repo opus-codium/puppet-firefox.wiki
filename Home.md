@@ -55,4 +55,5 @@ firefox::pref { 'browser.urlbar.formatting.enabled':        value => false }
 firefox::pref { 'dom.event.clipboardevents.enabled':        value => false }
 firefox::pref { 'browser.fixup.alternate.enabled':          value => false }
 firefox::pref { 'browser.fixup.dns_first_for_single_words': value => true }
+firefox::pref { 'browser.startup.page':                     value => 3 }
 ```
