@@ -31,6 +31,7 @@ firefox::pref { 'network.http.referer.XOriginPolicy':          value => 2 }
 firefox::pref { 'network.http.referer.spoofSource':            value => true }
 firefox::pref { 'network.http.sendSecureXSiteReferrer':        value => false }
 firefox::pref { 'privacy.donottrackheader.enabled':            value => true }
+firefox::pref { 'privacy.trackingprotection.enabled':          value => true }
 
 # 0 = accept all cookies by default (default)
 # 1 = only accept from the originating site (block third party cookies)
