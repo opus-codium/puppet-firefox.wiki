@@ -11,11 +11,11 @@ firefox::pref { 'security.mixed_content.block_display_content': value => true }
 # 2 - TLS 1.1
 # 3 - TLS 1.2
 # 4 - TLS 1.3
-firefox::pref { 'security.tls.version.min': value => 3 }
+firefox::pref { 'security.tls.version.min':                     value => 3 }
 
 # Disable controversial 0-RTT in TLS 1.3
-firefox::pref { 'security.tls.enable_0rtt_data': value => false }
-
+firefox::pref { 'security.tls.enable_0rtt_data':                value => false }
+firefox::pref { 'security.ssl.enable_false_start':              value => false }
 ```
 http://kb.mozillazine.org/Network.IDN_show_punycode
 
