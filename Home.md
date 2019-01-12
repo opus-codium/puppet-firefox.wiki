@@ -34,6 +34,7 @@ firefox::pref { 'privacy.donottrackheader.enabled':            value => true }
 firefox::pref { 'privacy.trackingprotection.enabled':          value => true }
 firefox::pref { 'signon.rememberSignons':                      value => false }
 firefox::pref { 'app.shield.optoutstudies.enabled':            value => true }
+firefox::pref { 'browser.urlbar.suggest.searches':             value => false }
 
 # 0 = accept all cookies by default (default)
 # 1 = only accept from the originating site (block third party cookies)
@@ -56,4 +57,5 @@ firefox::pref { 'dom.event.clipboardevents.enabled':        value => false }
 firefox::pref { 'browser.fixup.alternate.enabled':          value => false }
 firefox::pref { 'browser.fixup.dns_first_for_single_words': value => true }
 firefox::pref { 'browser.startup.page':                     value => 3 }
+firefox::pref { 'browser.search.widget.inNavBar':           value => false }
 ```
