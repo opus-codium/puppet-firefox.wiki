@@ -64,4 +64,5 @@ firefox::pref { 'security.insecure_connection_icon.enabled':        value => tru
 firefox::pref { 'security.insecure_connection_icon.pbmode.enabled': value => true }
 firefox::pref { 'security.insecure_connection_text.enabled':        value => true }
 firefox::pref { 'security.insecure_connection_text.pbmode.enabled': value => true }
+firefox::pref { 'intl.locale.requested':                            value => 'fr' }
 ```
