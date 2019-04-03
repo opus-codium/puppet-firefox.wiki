@@ -48,6 +48,17 @@ firefox::pref { 'security.ssl.disable_session_identifiers':    value => true }
 
 [1] Breaks login on ovh.com
 
+Depending on your DNS configuration, you may want to switch off DNS over HTTPS which is enabled by default in Firefox and relies on CloudFlare services as Trusted Recursive Resolver.  Read [A cartoon intro to DNS over HTTPS](https://hacks.mozilla.org/2018/05/a-cartoon-intro-to-dns-over-https/) and [Cloudflare Resolver for Firefox](https://developers.cloudflare.com/1.1.1.1/commitment-to-privacy/privacy-policy/firefox/) to decide if it makes sense for you to disable this.  It is also possible to adjust the configuration to rely on another DNS over HTTPS provider, see [Configure DNS Over HTTPS in Firefox](https://www.ghacks.net/2018/04/02/configure-dns-over-https-in-firefox/) 
+
+```puppet
+# 0: Off by default (default)
+# 1: Firefox will choose based on which is faster
+# 2: TRR preferred, fall back to DNS on failure
+# 3: TRR only, no DNS fallback
+# 5: TRR completely disabled
+firefox::pref { 'network.trr.mode': value => 5 }
+```
+
 # Usability
 
 ```puppet
