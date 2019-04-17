@@ -33,7 +33,6 @@ firefox::pref { 'network.http.referer.spoofSource':            value => true }
 firefox::pref { 'network.http.sendSecureXSiteReferrer':        value => false }
 firefox::pref { 'privacy.donottrackheader.enabled':            value => true }
 firefox::pref { 'privacy.trackingprotection.enabled':          value => true }
-firefox::pref { 'signon.rememberSignons':                      value => false }
 firefox::pref { 'app.shield.optoutstudies.enabled':            value => true }
 firefox::pref { 'browser.urlbar.suggest.searches':             value => false }
 
