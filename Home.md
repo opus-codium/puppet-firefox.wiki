@@ -68,6 +68,7 @@ firefox::pref { 'browser.newtabpage.enabled':                       value => fal
 firefox::pref { 'browser.search.widget.inNavBar':                   value => false }
 firefox::pref { 'browser.startup.homepage':                         value => 'about:blank' }
 firefox::pref { 'browser.startup.page':                             value => 3 }
+firefox::pref { 'browser.uidensity':                                value => 1 }
 firefox::pref { 'browser.urlbar.formatting.enabled':                value => false }
 firefox::pref { 'browser.urlbar.trimURLs':                          value => false }
 firefox::pref { 'dom.event.clipboardevents.enabled':                value => false }
