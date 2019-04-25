@@ -48,7 +48,7 @@ firefox::pref { 'security.ssl.disable_session_identifiers':    value => true }
 
 [1] Breaks login on ovh.com
 
-Depending on your DNS configuration, you may want to switch off DNS over HTTPS which is enabled by default in Firefox and relies on CloudFlare services as Trusted Recursive Resolver.  Read [A cartoon intro to DNS over HTTPS](https://hacks.mozilla.org/2018/05/a-cartoon-intro-to-dns-over-https/) and [Cloudflare Resolver for Firefox](https://developers.cloudflare.com/1.1.1.1/commitment-to-privacy/privacy-policy/firefox/) to decide if it makes sense for you to disable this.  It is also possible to adjust the configuration to rely on another DNS over HTTPS provider, see [Configure DNS Over HTTPS in Firefox](https://www.ghacks.net/2018/04/02/configure-dns-over-https-in-firefox/) 
+Depending on your DNS configuration, you may want to switch off DNS over HTTPS which is enabled by default in Firefox and relies on CloudFlare services as Trusted Recursive Resolver.  Read [A cartoon intro to DNS over HTTPS](https://hacks.mozilla.org/2018/05/a-cartoon-intro-to-dns-over-https/), [Cloudflare Resolver for Firefox](https://developers.cloudflare.com/1.1.1.1/commitment-to-privacy/privacy-policy/firefox/) and [DNS over HTTPS is coming whether ISPs and governments like it or not](https://nakedsecurity.sophos.com/2019/04/24/dns-over-https-is-coming-whether-isps-and-governments-like-it-or-not/) to decide if it makes sense for you to disable this.  It is also possible to adjust the configuration to rely on another DNS over HTTPS provider, see [Configure DNS Over HTTPS in Firefox](https://www.ghacks.net/2018/04/02/configure-dns-over-https-in-firefox/) 
 
 ```puppet
 # 0: Off by default (default)
