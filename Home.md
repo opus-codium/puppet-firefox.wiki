@@ -17,6 +17,8 @@ firefox::pref { 'security.tls.version.min':                     value => 3 }
 # Disable controversial 0-RTT in TLS 1.3
 firefox::pref { 'security.tls.enable_0rtt_data':                value => false }
 firefox::pref { 'security.ssl.enable_false_start':              value => false }
+firefox::pref { 'identity.fxaccounts.enabled':                  value => false }
+firefox::pref { 'identity.fxaccounts.toolbar.enabled':          value => false } # Toolbar is UX but here because of the previous line
 ```
 http://kb.mozillazine.org/Network.IDN_show_punycode
 
