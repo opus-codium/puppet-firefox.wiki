@@ -3,6 +3,7 @@ http://kb.mozillazine.org/About:config_entries
 # Security
 
 ```puppet
+firefox::pref { 'dom.security.https_only_mode':                 value => true }
 firefox::pref { 'signon.rememberSignons':                       value => false }
 firefox::pref { 'pdfjs.disabled':                               value => true }
 firefox::pref { 'network.IDN_show_punycode':                    value => true }
