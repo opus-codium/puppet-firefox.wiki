@@ -84,3 +84,38 @@ firefox::pref { 'security.insecure_connection_icon.pbmode.enabled': value => tru
 firefox::pref { 'security.insecure_connection_text.enabled':        value => true }
 firefox::pref { 'security.insecure_connection_text.pbmode.enabled': value => true }
 ```
+
+# Managing extensions
+
+```puppet
+class { 'firefox':
+  policies => {
+    'ExtensionSettings' => {
+      '<xpi-name>' => {
+        installation_mode => 'normal_installed',
+        install_url       => 'https://addons.mozilla.org/firefox/downloads/latest/<extension-name>/latest.xpi',
+      },
+    },
+  },
+}
+```
+
+Where:
+
+* `<xpi-name>` is the name of the .xpi file when the extension is installed, as present in the `~/.mozilla/firefox/<profile-name>/extensions` directory and without the `.xpi` extension;
+* `<extension-name>` is the name of the extension that appear in the address bar on https://addons.mozilla.org/, i.e. `https://addons.mozilla.org/en/firefox/addon/<extension-name>`.
+
+For example, the *Firefox Multi-Account Containers* is available from https://addons.mozilla.org/en-US/firefox/addon/multi-account-containers/ and is installed as `~/.mozilla/firefox/<profile-name>/extensions/@testpilot-containers.xpi`.  It can be managed this way:
+
+```puppet
+class { 'firefox':
+  policies => {
+    'ExtensionSettings' => {
+      '@testpilot-containers' => {
+        installation_mode => 'normal_installed',
+        install_url       => 'https://addons.mozilla.org/firefox/downloads/latest/multi-account-containers/latest.xpi',
+      },
+    },
+  },
+}
+```
