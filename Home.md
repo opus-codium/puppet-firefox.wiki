@@ -31,7 +31,7 @@ https://wiki.mozilla.org/Security/Referrer
 firefox::pref { 'network.http.sendRefererHeader':              value => 0 } # [1]
 firefox::pref { 'network.http.referer.trimmingPolicy':         value => 2 } # [2]
 firefox::pref { 'network.http.referer.XOriginTrimmingPolicy':  value => 2 }
-firefox::pref { 'network.http.referer.XOriginPolicy':          value => 2 }
+firefox::pref { 'network.http.referer.XOriginPolicy':          value => 2 } # [1, when generating tokens]
 firefox::pref { 'network.http.referer.spoofSource':            value => true }
 firefox::pref { 'network.http.sendSecureXSiteReferrer':        value => false }
 firefox::pref { 'privacy.donottrackheader.enabled':            value => true }
