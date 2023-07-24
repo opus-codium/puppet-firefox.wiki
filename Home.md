@@ -85,6 +85,7 @@ firefox::pref { 'security.insecure_connection_icon.pbmode.enabled': value => tru
 firefox::pref { 'security.insecure_connection_text.enabled':        value => true }
 firefox::pref { 'security.insecure_connection_text.pbmode.enabled': value => true }
 firefox::pref { 'toolkit.legacyUserProfileCustomizations.stylesheets': value => true }
+firefox::pref { 'widget.gtk.overlay-scrollbars.enabled':            value => false }
 ```
 
 # Managing extensions
