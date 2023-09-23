@@ -66,13 +66,14 @@ firefox::pref { 'network.trr.mode': value => 5 }
 # Usability
 
 ```puppet
+firefox::pref { 'browser.compactmode.show':                         value => true }
 firefox::pref { 'browser.fixup.alternate.enabled':                  value => false }
 firefox::pref { 'browser.fixup.dns_first_for_single_words':         value => true }
 firefox::pref { 'browser.newtabpage.enabled':                       value => false }
 firefox::pref { 'browser.search.widget.inNavBar':                   value => false }
 firefox::pref { 'browser.startup.homepage':                         value => 'about:blank' }
 firefox::pref { 'browser.startup.page':                             value => 3 }
-firefox::pref { 'browser.compactmode.show':                         value => true }
+firefox::pref { 'browser.translations.automaticallyPopup':          value => false }
 firefox::pref { 'browser.uidensity':                                value => 1 }
 firefox::pref { 'browser.urlbar.formatting.enabled':                value => false }
 firefox::pref { 'browser.urlbar.suggest.topsites':                  value => false }
