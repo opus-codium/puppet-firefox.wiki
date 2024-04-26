@@ -81,6 +81,7 @@ firefox::pref { 'browser.urlbar.trimURLs':                          value => fal
 firefox::pref { 'dom.event.clipboardevents.enabled':                value => false }
 firefox::pref { 'intl.locale.requested':                            value => 'fr' }
 firefox::pref { 'media.autoplay.enabled':                           value => false }
+firefox::pref { 'network.protocol-handler.external.mailto':         value => false } # Do not ask to handle mailto: links
 firefox::pref { 'security.insecure_connection_icon.enabled':        value => true }
 firefox::pref { 'security.insecure_connection_icon.pbmode.enabled': value => true }
 firefox::pref { 'security.insecure_connection_text.enabled':        value => true }
