@@ -1,6 +1,7 @@
+# Managing settings
 http://kb.mozillazine.org/About:config_entries
 
-# Security
+## Security settings
 
 ```puppet
 firefox::pref { 'dom.security.https_only_mode':                 value => true }
@@ -23,7 +24,7 @@ firefox::pref { 'identity.fxaccounts.toolbar.enabled':          value => false }
 ```
 http://kb.mozillazine.org/Network.IDN_show_punycode
 
-# Privacy
+## Privacy settings
 
 https://wiki.mozilla.org/Security/Referrer
 
@@ -64,7 +65,7 @@ Depending on your DNS configuration, you may want to switch off DNS over HTTPS w
 firefox::pref { 'network.trr.mode': value => 5 }
 ```
 
-# Usability
+## Usability settings
 
 ```puppet
 firefox::pref { 'browser.compactmode.show':                         value => true }
@@ -90,6 +91,20 @@ firefox::pref { 'security.insecure_connection_text.enabled':        value => tru
 firefox::pref { 'security.insecure_connection_text.pbmode.enabled': value => true }
 firefox::pref { 'toolkit.legacyUserProfileCustomizations.stylesheets': value => true }
 firefox::pref { 'widget.gtk.overlay-scrollbars.enabled':            value => false }
+```
+
+## Artificial Intelligence settings
+
+More and more AI stuff is integrated into Firefox, which may be incompatible with pour security treat model, privacy and user experience.  A few settings allow to disable globally all AI features but still allow you to opt-in the ones you need if necessary:
+
+```
+# Accepted values: available, default, blocked
+firefox::pref { 'browser.ai.control.default':              value => 'blocked' }
+firefox::pref { 'browser.ai.control.linkPreviewKeyPoints': value => 'blocked' }
+firefox::pref { 'browser.ai.control.pdfjsAltText':         value => 'blocked' }
+firefox::pref { 'browser.ai.control.sidebarChatbot':       value => 'blocked' }
+firefox::pref { 'browser.ai.control.smartTabGroups':       value => 'blocked' }
+firefox::pref { 'browser.ai.control.translations':         value => 'available' }
 ```
 
 # Managing extensions
