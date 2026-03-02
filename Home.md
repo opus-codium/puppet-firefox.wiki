@@ -97,7 +97,7 @@ firefox::pref { 'widget.gtk.overlay-scrollbars.enabled':            value => fal
 
 More and more AI stuff is integrated into Firefox, which may be incompatible with pour security treat model, privacy and user experience.  A few settings allow to disable globally all AI features but still allow you to opt-in the ones you need if necessary:
 
-```
+```puppet
 # Accepted values: available, default, blocked
 firefox::pref { 'browser.ai.control.default':              value => 'blocked' }
 firefox::pref { 'browser.ai.control.linkPreviewKeyPoints': value => 'blocked' }
